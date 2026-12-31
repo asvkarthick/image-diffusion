@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A noisy corner that turns into a clean circle -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFFFFF" android:pathData="M58,58m-18,0a18,18 0,1 1,36 0a18,18 0,1 1,-36 0" />
+    <path android:fillColor="#7AD9BF" android:pathData="M32,32h6v6h-6zM42,30h5v5h-5zM30,43h5v5h-5zM52,32h4v4h-4zM33,54h4v4h-4zM62,34h3v3h-3zM36,64h3v3h-3z" />
+</vector>

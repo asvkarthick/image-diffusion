@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DiffuseEdit</string>
+    <string name="tagline">Edit photos with words. Runs on this phone only.</string>
+    <string name="model_title">Model needed</string>
+    <string name="model_text">Create the model zip on your PC (see README), copy it to this phone, then import it here. This is needed once.</string>
+    <string name="import_model">Import model zip</string>
+    <string name="change_model">Import another model</string>
+    <string name="image_hint">Tap to choose a photo</string>
+    <string name="image_description">Photo. After an edit, touch and hold to see the original.</string>
+    <string name="badge_before">Original</string>
+    <string name="badge_after">Edited · hold to compare</string>
+    <string name="pick_photo">Choose photo</string>
+    <string name="prompt_label">What should change?</string>
+    <string name="prompt_hint">e.g. turn it into a watercolor painting</string>
+    <string name="prompt_needed">Describe the change first</string>
+    <string name="example_1">make it snowy</string>
+    <string name="example_2">turn it into a watercolor painting</string>
+    <string name="example_3">make it look like sunset</string>
+    <string name="example_4">make it a pencil sketch</string>
+    <string name="size_label">Size</string>
+    <string name="size_fast">Fast 256</string>
+    <string name="size_balanced">Balanced 384</string>
+    <string name="size_detail">Detail 512</string>
+    <string name="advanced">Advanced settings</string>
+    <string name="steps_value">Steps: %1$d (%2$d model runs)</string>
+    <string name="text_guidance_value">Follow the text: %1$.1f</string>
+    <string name="image_guidance_value">Keep the photo: %1$.1f</string>
+    <string name="image_guidance_note">Values above 1.0 usually add one more model run per step.</string>
+    <string name="seed_label">Seed (same seed, same result)</string>
+    <string name="seed_hint">random</string>
+    <string name="new_seed">New seed</string>
+    <string name="generate">Generate</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="share">Share</string>
+    <string name="reuse">Edit again</string>
+    <string name="saved">Saved to Pictures/DiffuseEdit</string>
+    <string name="save_failed">Could not save: %1$s</string>
+    <string name="about">DiffuseEdit %1$s\nModel: %2$s</string>
+    <string name="no_model">none</string>
+</resources>

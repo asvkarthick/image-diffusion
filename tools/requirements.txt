@@ -1,0 +1,13 @@
+# Versions the export was tested with (Python 3.10 - 3.13)
+torch==2.8.0
+diffusers==0.35.2
+transformers==4.57.1
+peft==0.17.1
+accelerate==1.10.1
+safetensors
+onnx==1.19.1
+onnxruntime==1.27.0; python_version >= "3.11"
+onnxruntime==1.23.2; python_version < "3.11"  # last version for Python 3.10
+numpy
+pillow
+ftfy
